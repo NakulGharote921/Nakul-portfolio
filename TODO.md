@@ -7,9 +7,10 @@
 - [x] Create personalized README.md
 
 ## Remaining:
-- [ ] Setup EmailJS .env for contact form (optional)
-- [ ] Finalize project (complete)
+- [x] Update vite.config.js for Vite bundle size warning fix
+- [x] Test npm run build (success: chunks split, three:691KB, r3f:644KB, no warnings)
+- [ ] Setup EmailJS .env (optional)
+- [ ] Finalize/deploy (complete)
 
-Next: Optional EmailJS setup or mark complete.
 
 
